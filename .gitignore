@@ -1,0 +1,10 @@
+# Mac system files
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Zip files
+*.zip
+
+
